@@ -10,3 +10,7 @@ The two scripts run with Node.js 22.18 or later, which executes TypeScript direc
 
     node check_examples.ts
     node generate.ts
+
+The same files are archived with the paper on Zenodo: https://doi.org/10.5281/zenodo.25515043
+
+Copyright 2026 Joshua Blake Smith. Licensed under the [Apache License 2.0](LICENSE).
