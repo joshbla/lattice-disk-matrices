@@ -1,6 +1,6 @@
 # Rank Geometry of Lattice Disk Matrices: proofs and code
 
-Files accompanying the paper "Rank Geometry of Lattice Disk Matrices" by Joshua Blake Smith.
+Files accompanying the paper "Rank Geometry of Lattice Disk Matrices" by Joshua Blake Smith. The paper can be read online at https://joshbla.github.io/lattice-disk-matrices/.
 
 - [`lean/`](lean) contains Lean 4 proofs of the paper's statements. Its [README](lean/README.md) explains how to check them, and [STATEMENTS.md](lean/STATEMENTS.md) maps the paper's results to their Lean proofs and notes the limits of the formalisation.
 - [`check_examples.ts`](check_examples.ts) recomputes selected numerical examples and identities from the paper and stops with an error if any disagrees.
