@@ -1,0 +1,41 @@
+# Rank Geometry of Lattice Disk Matrices
+
+> Complete algebraic and geometric analysis of the matrix rank of $0/1$ lattice disk indicator matrices across all sub-pixel centres and radii, together with term rank, outlines, annuli, zero-fill elimination, and radial polynomial fillings.
+
+- **Author:** Joshua Blake Smith (ORCID: https://orcid.org/0009-0002-2220-1287)
+- **Published:** 2026-12-22 (Version 1)
+- **DOI:** https://doi.org/10.5281/zenodo.25515043
+- **License:** CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+- **Lean 4 verification:** Formally verified in Lean 4, apart from the running-time remark in Theorem 5.1(a).
+
+## Recommended files for AI readers
+
+- **Full text in clean Markdown (recommended for AI):** https://joshbla.github.io/lattice-disk-matrices/paper.md
+- **Standalone LaTeX source (with inlined figures and bibliography):** https://joshbla.github.io/lattice-disk-matrices/paper.tex
+- **Published PDF (canonical version to cite):** https://joshbla.github.io/lattice-disk-matrices/paper.pdf
+- **Web edition (HTML):** https://joshbla.github.io/lattice-disk-matrices/
+- **Zenodo record:** https://doi.org/10.5281/zenodo.25515043
+- **Lean 4 proofs and verification scripts:** https://github.com/joshbla/lattice-disk-matrices
+
+## Model and default sampling convention
+
+For a closed Euclidean disk of radius $\rho \ge 0$ centred at $(a,b) \in \mathbb{R}^2$, the lattice disk indicator matrix $D_\rho(a,b)$ on $\mathbb{Z}^2$ has entry $1$ when $(i-a)^2 + (j-b)^2 \le \rho^2$ and $0$ otherwise. By lattice symmetry every centre reduces to $\Omega = [0, 1/2]^2$. Unless stated otherwise, results cover closed uncropped disks of positive integer radius $R \ge 1$ on $\mathbb{Z}^2$, with matrix rank over an arbitrary field $\mathbb{F}$.
+
+## Main results
+
+- **Corner-count lemma (Lemma 2.1):** Over every field $\mathbb{F}$, $\operatorname{rank}_{\mathbb{F}} D_\rho(a,b) = \#\{\text{distinct nonempty rows}\} = |\max P_{a,b}(\rho)|$, witnessed by a unit-lower-triangular minor.
+- **Exact ranks and integer-radius extrema (Propositions 2.3, 2.5, Theorems 2.9, 2.10):** For every integer $R \ge 1$ and every field $\mathbb{F}$:
+  - Lattice-point centre $(0,0)$: $\operatorname{rank}_{\mathbb{F}} D_R(0,0) = 2R + 1 - \lfloor \sqrt{2}\,R \rfloor$.
+  - Global maximum over all $(a,b) \in \mathbb{R}^2$, attained at the quarter shift $(1/4, 1/4)$: $4R - \lfloor \sqrt{8}\,R \rfloor$.
+  - Global minimum over all $(a,b) \in \mathbb{R}^2$, attained at the edge midpoint $(0, 1/2)$: $2R - \operatorname{round}(\sqrt{2}\,R)$.
+- **Uniform asymptotic slope and average rank (Theorems 3.1, 3.2):** For real $\rho \ge 1$, $\operatorname{rank}_{\mathbb{F}} D_\rho(a,b) = c(a,b)\rho + O(\rho^{2/3})$ uniformly on $\Omega = [0,1/2]^2$ with explicit concave slope $c(a,b)$, giving $\max/\min \to 2$ and the leading coefficient of the uniform-centre average rank.
+- **Maximising set geometry (Theorems 3.5, 3.6, Corollary 3.7):** At integer $R$, the maximising set $\mathcal{M}_R \subseteq \Omega = [0,1/2]^2$ has diameter $\Theta(R^{-1/2})$ and area $\asymp \sqrt{\theta_R / R}\,\min(R^{-1/2}, 1 - \theta_R)$ with $\theta_R = \{\sqrt{8}\,R\}$, dropping to $\Theta(R^{-3/2})$ along Pell-type radii.
+- **Arbitrary nonzero fillings, outlines, annuli, and elimination (Theorems 4.1, 4.4, 4.6, 4.8, Propositions 4.3, 4.11):** Exact disk term rank at every centre with odd/even invertibility alternation on minimal boxes ($n = 2R+1$ at $(0,0)$ is always singular, while $n = 2R$ at $(1/2,1/2)$ admits invertible fillings whenever $|\mathbb{F}| \ge 3$); exact annulus term-rank drop threshold $r_E \approx (R - |b-a|)/\sqrt{2}$ on $\Omega$; zero-fill $LU$ elimination with $n^3/6 + O(n^2)$ scheduled multiply-subtract updates on $2R \times 2R$ minimal boxes.
+- **Radial polynomial fillings (Theorems 5.1, 5.3, 5.4, 5.5):** For radial polynomial fillings of degree $m \ge 1$, a min-max theorem for Ferrers-truncated polynomial kernels and the Schoenberg-Whitney theorem yield the generic rank over every field extension $\mathbb{F} \supseteq \mathbb{Q}(a,b) \subseteq \mathbb{R}$ (in particular over $\mathbb{R}$): at integer radii $R \ge 1$ it is the indicator rank plus degree $m$ plus an explicit geometric surplus, capped by the reduced dimensions. The surplus vanishes at every radius exactly at the nine centres $\{0, 1/4, 1/2\}^2$ and grows linearly elsewhere, making the generic slope discontinuous across $\Omega$.
+
+## Companion paper
+
+- **Rank and Border Rank of Centred Lattice Ball Tensors** (higher dimensions $d \ge 3$):
+  - Web: https://joshbla.github.io/lattice-ball-tensors/
+  - AI guide (llms.txt): https://joshbla.github.io/lattice-ball-tensors/llms.txt
+  - DOI: https://doi.org/10.5281/zenodo.25700937
